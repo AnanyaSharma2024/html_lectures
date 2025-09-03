@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>INPUT</h1>
+    <fieldset>
+        <legend>Personal Bio-Data</legend>
+    <form action="#">
+        <label for="naam">Name:</label>
+        <input type="text" id="naam" placeholder="Enter your name">
+        <br>
+        <!-- AUTO FOCUS SE JO FIELD IMPORTANT AND PHELE BHARNI H ISILIYE USE KRTE HAI  -->
+        <label for="pass">Password:</label>
+        <input autofocus type="password" id="pass">
+        <br>
+        <label for="mail">Email:</label>
+        <input type="email" id="mail">
+        <br>
+        <label for="din">Date:</label>
+        <input type="date" id="din">
+        <br>
+        <label for="rang">Color:</label>
+        <input type="color" id="rang">
+        <br>
+        <label for="wakt">Time:</label>
+        <input type="time" id="wakt">
+        <br>
+        <label for="no">Number:</label>
+        <input type="number" id="no" minlength="10">
+        <br>
+        <label for="file">File:</label>
+        <input type="file" id="file">
+        <br>
+        <label for="range">Range:</label>
+        <input type="range" id="range">
+        <br>
+        <label for="tel">Tel:</label>
+        <input type="tel" id="tel" maxlength="10">
+        <br>
+        <label for="tick">Checkbox:</label>
+        <input type="checkbox" id="tick">
+        <br>
+        Gender:
+        <label for="rad">Male</label>
+        <input type="radio" name="gender" id="rad">
+        <label for="rad">Female</label>
+        <input type="radio" name="gender" id="rad">
+        <label for="rad">Other</label>
+        <input type="radio" name="gender" id="rad">
+        <br>
+        Textarea:
+        <textarea name="" id="area" cols="30" rows="2">Address:</textarea>
+        <br><br>
+        Select your birthday month from this Drop Down: 
+        <select>
+            <option value="">jan</option>
+            <option value="">feb</option>
+            <option value="">mar</option>
+        </select>
+            <br>
+            <br>
+        YEH FIELD DISABLED HAI
+        <label for="e">Email:</label>
+        <input disabled type="email" id="e">
+        <br>
+        <button>Submit</button>
+    </form>
+    </fieldset>
+</body>
+</html>
